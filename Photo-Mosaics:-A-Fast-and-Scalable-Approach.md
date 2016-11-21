@@ -1,6 +1,6 @@
 ##Photo Mosaics: A Fast and Scalable Approach
 
-*Alessia Nardotto, Catherine Bowen, Claire Foran, Eimear Foley, Gabrielle Stephanov and Barry O' Sullivan  
+*Wrriten by: Alessia Nardotto, Catherine Bowen, Claire Foran, Eimear Foley, Gabrielle Stephanov and Barry O' Sullivan  
 {alessia.nardotto | catherine.bowen | claire.foran | eimear.foley | gabrielle.stephanov }@insight-centre.org*
 
 ###Abstract 
@@ -15,7 +15,8 @@ Our approach combines image processing with combinatorial optimization and const
 
 A set of images can be condensed into a set of RGB values which we used to produce a photo mosaic. Similarly, we break down the photo we wish to make a mosaic of into a set of RGB values. In order to find the optimal solution, a combinated weighted Euclidean distance formula is used to calculate the colour distances between two RGB values to create an optimal matching between images and tiles of the chosen photo. 
 
-![alt text](https://github.com/CatherineBowen/photomosaic/blob/master/formula.png "formula") 
+![alt text](https://github.com/CatherineBowen/photomosaic/blob/master/formula.png "formula")   
+
 *Figure 1. Combinated Weighted Euclidean Distance formula*
 
 The output of this function is a cost matrix which forms the input of our Numberjack constraints model. 
