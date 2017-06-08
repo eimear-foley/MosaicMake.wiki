@@ -23,7 +23,7 @@ The output of this function is a cost matrix which forms the input of our Number
 
 ### 3. Constraints Model 
 
-Numberjack**[1]** is a modelling package written in Python for constraint programming. Our Numberjack model takes the cost matrix and calculates the cheapest cost using the C solver SCIP. It was shown by experiment that as the size of the problem was increased, the search time grew exponentially. In order to overcome this limitation we allowed duplicates under a relaxed assignment problem. 
+Numberjack[1] is a modelling package written in Python for constraint programming. Our Numberjack model takes the cost matrix and calculates the cheapest cost using the C solver SCIP. It was shown by experiment that as the size of the problem was increased, the search time grew exponentially. In order to overcome this limitation we allowed duplicates under a relaxed assignment problem. 
 
 Our model produces a boolean matrix which is flattened into a list of co-ordinates for the program to slot a given image from the set of images to its best match given every other match in the tiles of the chosen photo.  
 
@@ -51,7 +51,7 @@ Our model produces a boolean matrix which is flattened into a list of co-ordinat
   
 ### 4. Image Processing 
 
-Pillow**[2]**, a fork of Python Imaging Library, provided us with the image manipulation tools to produce a high quality mosaic image. After experimenting, we concluded that blending the original photo with the mosaic image at a chosen opacity and using edge-enhancement resulted in  clearer definition and higher precision making of the photo mosaic.   
+Pillow[2], a fork of Python Imaging Library, provided us with the image manipulation tools to produce a high quality mosaic image. After experimenting, we concluded that blending the original photo with the mosaic image at a chosen opacity and using edge-enhancement resulted in  clearer definition and higher precision making of the photo mosaic.   
 
 ### 5. Evaluation 
 
@@ -73,5 +73,5 @@ This approach provides optimal solutions. However, higher quality solutions e.g.
 This publication has emanated from research conducted with the financial support of Science Foundation Ireland (SFI) under the SFI Scholarship Program. 
 
 ### 7. References 
-[1] http://numberjack.ucc.ie/   
-[2] https://python-pillow.org/
+[1]: http://numberjack.ucc.ie/   
+[2]: https://python-pillow.org/
