@@ -75,3 +75,5 @@ This publication has emanated from research conducted with the financial support
 ### 7. References 
 [1]: http://numberjack.ucc.ie/   
 [2]: https://python-pillow.org/
+1. http://numberjack.ucc.ie/   
+2. https://python-pillow.org/
